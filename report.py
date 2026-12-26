@@ -19,6 +19,37 @@ from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.lib.units import inch
 from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
+def compute_counters(folder):
+    """Median of three central launches per run, then median of five runs."""
+    samples = []
+    for trial in range(1, 6):
+        path = (folder if trial == 1 else folder / f"trial{trial}") / "ncu.csv"
+        with path.open() as stream:
+            # Nsight writes application stdout before its CSV header.
+            header = next(line for line in stream if line.startswith('"ID"'))
+            reader = csv.DictReader(stream, fieldnames=next(csv.reader([header])))
+            next(reader)  # Units
+            rows = list(reader)
+        if len(rows) != 3:
+            raise ValueError(f"Expected three profiled kernels in {path}")
+        samples.append(rows)
+
+    def metric(key):
+        return median(median(float(row[key].replace(",", "")) for row in rows)
+                      for rows in samples)
+
+    stalls = "smsp__average_warps_issue_stalled_"
+    conflicts = "l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_"
+    return [
+        ["Nsight Compute", "Median", "Counter", "Median"],
+        ["Achieved occupancy", f"{metric('sm__warps_active.avg.pct_of_peak_sustained_active'):.2f}%",
+         "DRAM throughput", f"{metric('gpu__dram_throughput.avg.pct_of_peak_sustained_elapsed'):.2f}%"],
+        ["Barrier stalls", f"{metric(stalls+'barrier_per_issue_active.ratio'):.2f}",
+         "Short scoreboard stalls", f"{metric(stalls+'short_scoreboard_per_issue_active.ratio'):.2f}"],
+        ["Load bank conflicts", f"{metric(conflicts+'ld.sum'):,.0f}",
+         "Store bank conflicts", f"{metric(conflicts+'st.sum'):,.0f}"],
+    ]
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("logs", type=Path)
@@ -302,6 +333,9 @@ def main():
     else:
         para("Nsight interpretation pending. Use the saved launch and kernel summaries, "
              "achieved occupancy and throughput counters to identify the strongest measured limit.")
+    profile = (args.gpu_logs or args.logs) / "profile"
+    if (profile / "ncu-version.txt").exists():
+        table(compute_counters(profile))
     hybrid = group("hybrid_compare")
     if hybrid:
         heading("D2 | MPI with OpenMP")

@@ -21,4 +21,4 @@ Run `bin/seq 10 10 0` to show the instructor's public case. Repeat with ID 6 and
 3. Trace the top-left corner of a tile. Point to the extra entry in the incoming right-edge segment and show which cell produced it.
 4. Explain how to select the last tied position instead. Change the comparison in both Result methods and change the MPI position reduction to MAX with sentinel zero. Update the oracle before checking results.
 5. Run a rectangular case with a short final tile. Explain why clipping tile dimensions preserves the score.
-6. Show the profiler evidence collected on your hardware. Explain one CUDA limit using the recorded counter or timing.
+6. Open page 7 and logs/gpu/profile/ncu.csv. Explain why all 128 threads must reach the barrier even when only 48 can update cells. The median barrier stall was 8.48 warp cycles per issued instruction. DRAM throughput reached 2.68% of peak in the sampled waves. Shared-memory conflicts and device DRAM traffic are separate measurements. A shuffle reduction leaves the barriers inside the tile loop unchanged.

@@ -90,14 +90,20 @@ Regenerate the PDF and its five figures from the committed logs in the project r
 python3 report.py logs/cpu CE403_Report.pdf --gpu-logs logs/gpu --profile-notes profile-notes.txt
 ```
 
-The laptop used Ubuntu 26.04 with Open MPI 5.0.10, GCC 15.2, CUDA 12.4, Nsight Systems 2026.1.3 and Nsight Compute 2024.1.1. The Ubuntu 2023 Systems package returned API events only on this system. For the recorded kernel traces, the NVIDIA WSL package was extracted under the WSL user's local opt directory. With that CLI on PATH, repeat the profile separately from benchmarks.
+The laptop used Ubuntu 26.04 with Open MPI 5.0.10, GCC 15.2, CUDA 12.4, Nsight Systems 2026.1.3 and Nsight Compute 2026.2.1 for the final counters. The Ubuntu 2023 Systems package returned API events only on this system. For the recorded kernel traces, the NVIDIA WSL package was extracted under the WSL user's local opt directory. With that CLI on PATH, repeat the profile separately from benchmarks.
 
 ```bash
-export PATH="$HOME/.local/opt/ce403-nsys/opt/nvidia/nsight-systems/2026.1.3/bin:$PATH"
+export PATH="$HOME/.local/opt/ce403-ncu/opt/nvidia/nsight-compute/2026.2.1:$HOME/.local/opt/ce403-nsys/opt/nvidia/nsight-systems/2026.1.3/bin:$PATH"
 bash profile_cuda.sh logs/repeat/profile 20000 20000 48 cuda_tile
 ```
 
-The script records five Systems traces and exports per-trial SQLite data and timeline.csv before attempting Compute. On this laptop the driver denied hardware counters. The final command may exit with an error for that reason. The raw message is in logs/gpu/profile/ncu.csv. All timing claims use the successful Systems traces or the separate benchmark CSVs. Profile notes describe the submitted run only. Update those notes before using different measurements.
+The script records five Systems traces and five Compute runs. After enabling access to GPU performance counters, the Compute step was repeated separately with the newer CLI. To repeat only this step, use the following command with a fresh output directory.
+
+```bash
+NCU_ONLY=1 bash profile_cuda.sh logs/repeat/compute 20000 20000 48 cuda_tile
+```
+
+In logs/gpu/profile, tools.txt reflects the original Systems session and ncu-version.txt records the successful counter session. The first run is in that directory and trial2 through trial5 contain the other four. Each ncu.csv includes program output, a header, a units row and three kernel records after skipping 415 matching launches. The report takes each counter's median over those launches and then over the five runs. Profiler replay times are excluded from speedup calculations. See page 7 for the interpretation. Update profile-notes.txt when using different measurements.
 
 The ZIP includes CE403_ID6.bundle. To restore the full Git history, run `git clone CE403_ID6.bundle ../CE403_restored` from the extracted directory. The bundle preserves executable permissions. If running directly from the ZIP extraction, invoke shell scripts with bash.
 

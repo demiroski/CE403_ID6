@@ -15,6 +15,7 @@ small=$(( n < m ? n : m ))
 skip=$(( (small + side - 1) / side - 2 ))
 if (( skip < 0 )); then skip=0; fi
 mkdir -p "$out"
+if [[ ${NCU_ONLY:-0} != 1 ]]; then
 nsys --version >"$out/tools.txt"
 ncu --version >>"$out/tools.txt"
 echo "variant=$variant n=$n m=$m id=6 tile=$tile skip=$skip" >>"$out/tools.txt"
@@ -45,6 +46,15 @@ for trial in range(1,6):
         # All kernels in this program use one stream and cannot overlap.
         print(trial,count,active,span,span-active,active/span,sep=",")
 PY
-ncu --csv --page raw --kernel-name regex:"$kernel" --launch-skip "$skip" --launch-count 3 \
-    --section SpeedOfLight --section Occupancy bin/"$variant" "$n" "$m" 6 "$tile" \
-    >"$out/ncu.csv" 2>"$out/ncu.log"
+fi
+ncu --version >"$out/ncu-version.txt"
+echo "variant=$variant n=$n m=$m id=6 tile=$tile skip=$skip" >>"$out/ncu-version.txt"
+for trial in 1 2 3 4 5; do
+    folder=$out
+    if (( trial > 1 )); then folder="$out/trial$trial"; mkdir -p "$folder"; fi
+    ncu --csv --page raw --kernel-name regex:"$kernel" --launch-skip "$skip" --launch-count 3 \
+        --section SpeedOfLight --section Occupancy --section MemoryWorkloadAnalysis \
+        --section WarpStateStats --section SchedulerStats \
+        --metrics l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_ld.sum,l1tex__data_bank_conflicts_pipe_lsu_mem_shared_op_st.sum \
+        bin/"$variant" "$n" "$m" 6 "$tile" >"$folder/ncu.csv" 2>"$folder/ncu.log"
+done
