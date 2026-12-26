@@ -1,3 +1,0 @@
-seq: 32 cases passed
-omp_diag: 32 cases passed
-omp_tile: 32 cases passed
