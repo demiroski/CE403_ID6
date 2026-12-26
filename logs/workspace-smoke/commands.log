@@ -1,0 +1,777 @@
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/seq 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.026670307
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/seq 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.025974134
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/seq 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.033985783
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/seq 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.026761087
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/seq 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.027021639
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.181425210
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.133612239
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.014069460
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.130932370
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.016757038
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 32
+best=28 i=3190 j=1544 checksum=11765862 time=0.052867474
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 32
+best=28 i=3190 j=1544 checksum=11765862 time=0.069725750
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 32
+best=28 i=3190 j=1544 checksum=11765862 time=0.114599555
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 32
+best=28 i=3190 j=1544 checksum=11765862 time=0.075439890
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 32
+best=28 i=3190 j=1544 checksum=11765862 time=0.065631335
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.024864085
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.042409304
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.038080222
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.024433989
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.010232602
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.018037874
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.018618507
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.023383139
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.020421983
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.020039793
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.021353378
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.024511816
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.021427319
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.019534584
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.026882569
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.968945746
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.639267303
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.038304232
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.024314125
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.046874748
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.016976241
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.017200783
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.013785219
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.025225024
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.007599833
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.161476227
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.034006528
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.026165457
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.020946883
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.021837828
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.016633680
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.009953340
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.025052770
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.009798107
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.016807532
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.022148910
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.022894230
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.033091737
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.017626813
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_diag 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.035306496
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.032945998
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.024554385
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.018127315
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.026522564
+PEAK_RSS_KIB=8064
+
+OMP_NUM_THREADS=4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/omp_tile 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.022700870
+PEAK_RSS_KIB=8064
+
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+mpirun --mca pml ob1 --bind-to none -np 2 bin/pingpong
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.011200775
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10168
+PEAK_RSS_KIB=10456
+PEAK_RSS_KIB=10472
+PEAK_RSS_KIB=10356
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.010355974
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10372
+PEAK_RSS_KIB=10356
+PEAK_RSS_KIB=10200
+PEAK_RSS_KIB=10304
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.009551126
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10456
+PEAK_RSS_KIB=10232
+PEAK_RSS_KIB=10112
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.019177404
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10540
+PEAK_RSS_KIB=10088
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 16
+best=28 i=3190 j=1544 checksum=11765862 time=0.017881285
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10540
+PEAK_RSS_KIB=10232
+PEAK_RSS_KIB=10456
+PEAK_RSS_KIB=10352
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.011581157
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10228
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.010642225
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10176
+PEAK_RSS_KIB=10168
+PEAK_RSS_KIB=10420
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.014452062
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10128
+PEAK_RSS_KIB=10168
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.011793777
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=9840
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 64
+best=28 i=3190 j=1544 checksum=11765862 time=0.012600620
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10268
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.014154284
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=9968
+PEAK_RSS_KIB=10308
+PEAK_RSS_KIB=10356
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.012498599
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10264
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.012769667
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10300
+PEAK_RSS_KIB=10196
+PEAK_RSS_KIB=10176
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010648186
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10380
+PEAK_RSS_KIB=10228
+PEAK_RSS_KIB=10128
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.012375805
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10380
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.014230798
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10356
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.011488486
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10440
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10292
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.011048034
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10420
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.014678640
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10300
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10292
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 256
+best=28 i=3190 j=1544 checksum=11765862 time=0.012085624
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10128
+PEAK_RSS_KIB=10088
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 512
+best=28 i=3190 j=1544 checksum=11765862 time=0.016921031
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10308
+PEAK_RSS_KIB=10052
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 512
+best=28 i=3190 j=1544 checksum=11765862 time=0.017677859
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10176
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10164
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 512
+best=28 i=3190 j=1544 checksum=11765862 time=0.015740927
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10248
+PEAK_RSS_KIB=10420
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10352
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 512
+best=28 i=3190 j=1544 checksum=11765862 time=0.012996633
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10420
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10292
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 512
+best=28 i=3190 j=1544 checksum=11765862 time=0.013703425
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10260
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 1024
+best=28 i=3190 j=1544 checksum=11765862 time=0.024214322
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10036
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10356
+PEAK_RSS_KIB=10424
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 1024
+best=28 i=3190 j=1544 checksum=11765862 time=0.030600249
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10376
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 1024
+best=28 i=3190 j=1544 checksum=11765862 time=0.019414839
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10108
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 1024
+best=28 i=3190 j=1544 checksum=11765862 time=0.016429702
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10172
+PEAK_RSS_KIB=10380
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 1024
+best=28 i=3190 j=1544 checksum=11765862 time=0.035272211
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10308
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10424
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 4096
+best=28 i=3190 j=1544 checksum=11765862 time=0.030790881
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10420
+PEAK_RSS_KIB=10432
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10516
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 4096
+best=28 i=3190 j=1544 checksum=11765862 time=0.030435362
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10312
+PEAK_RSS_KIB=10176
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10432
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 4096
+best=28 i=3190 j=1544 checksum=11765862 time=0.029788449
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10308
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10432
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 4096
+best=28 i=3190 j=1544 checksum=11765862 time=0.039491433
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10256
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=9840
+PEAK_RSS_KIB=10432
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 4096
+best=28 i=3190 j=1544 checksum=11765862 time=0.045144308
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10492
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10432
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.036678354
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.028164899
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.033362776
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.030390494
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.027237095
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 925 6 128
+best=26 i=693 j=804 checksum=2946103 time=0.006941703
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 925 6 128
+best=26 i=693 j=804 checksum=2946103 time=0.007349927
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 925 6 128
+best=26 i=693 j=804 checksum=2946103 time=0.006418887
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10180
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 925 6 128
+best=26 i=693 j=804 checksum=2946103 time=0.006552187
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 925 6 128
+best=26 i=693 j=804 checksum=2946103 time=0.006971256
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.019579895
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10436
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.017562564
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10352
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.016570103
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10480
+PEAK_RSS_KIB=10300
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.014837659
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10436
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.019579155
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10480
+PEAK_RSS_KIB=10308
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 1850 6 128
+best=28 i=3190 j=1544 checksum=5893414 time=0.008642879
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10436
+PEAK_RSS_KIB=10180
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 1850 6 128
+best=28 i=3190 j=1544 checksum=5893414 time=0.007984219
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10436
+PEAK_RSS_KIB=10352
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 1850 6 128
+best=28 i=3190 j=1544 checksum=5893414 time=0.007720943
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 1850 6 128
+best=28 i=3190 j=1544 checksum=5893414 time=0.009601629
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 2 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 1850 6 128
+best=28 i=3190 j=1544 checksum=5893414 time=0.011591941
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10096
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.013926079
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010961904
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=9968
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.013857065
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10432
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010225638
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10368
+PEAK_RSS_KIB=9968
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.015704631
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10168
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10292
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010651958
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10304
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.011492952
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10192
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10352
+PEAK_RSS_KIB=10424
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.011750469
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10232
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.013030983
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10096
+PEAK_RSS_KIB=10264
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10228
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.011807090
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10424
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10168
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010658078
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10164
+PEAK_RSS_KIB=10252
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10228
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.014854574
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10168
+PEAK_RSS_KIB=10292
+PEAK_RSS_KIB=10380
+PEAK_RSS_KIB=10168
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.019601968
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10224
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.017947451
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10228
+PEAK_RSS_KIB=10296
+PEAK_RSS_KIB=10400
+PEAK_RSS_KIB=10228
+
+OMP_NUM_THREADS=1 mpirun --mca pml ob1 --bind-to none -np 4 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/mpi 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.010883565
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10180
+PEAK_RSS_KIB=10252
+PEAK_RSS_KIB=10304
+PEAK_RSS_KIB=10296
+
+OMP_NUM_THREADS=4 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/hybrid 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.261604353
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=4 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/hybrid 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.150591401
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=4 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/hybrid 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.273909627
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10352
+
+OMP_NUM_THREADS=4 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/hybrid 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.053214908
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+
+OMP_NUM_THREADS=4 mpirun --mca pml ob1 --bind-to none -np 1 /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 memory.py bin/hybrid 3500 3700 6 128
+best=28 i=3190 j=1544 checksum=11765862 time=0.160165202
+hwloc/linux: failed to find sysfs cpu topology directory, aborting linux discovery.
+PEAK_RSS_KIB=10224
+
