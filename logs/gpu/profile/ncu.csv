@@ -1,0 +1,5 @@
+==PROF== Connected to process 855 (/mnt/c/Users/adamd/Documents/Codex/2026-12-26/i-already-have-an-existing-implementation/outputs/CE403_ID6/bin/cuda_tile)
+==ERROR== ERR_NVGPUCTRPERM - The user does not have permission to access NVIDIA GPU Performance Counters on the target device 0. For instructions on enabling permissions and to get more information see https://developer.nvidia.com/ERR_NVGPUCTRPERM
+best=32 i=3249 j=19698 checksum=364905274 time=0.386927368
+==PROF== Disconnected from process 855
+==WARNING== No kernels were profiled.

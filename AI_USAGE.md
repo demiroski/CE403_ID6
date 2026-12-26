@@ -1,7 +1,9 @@
-Draft AI usage statement for Adam Demiroski. Verify and update this statement after your own runs and before submission.
+Adam Demiroski | CE-403 | Personal ID 6
 
-ChatGPT Codex helped translate the assignment into a source layout and generated initial sequential, OpenMP, MPI and CUDA implementations, verification cases, benchmark scripts and report text. It assisted with interpreting the wavefront dependencies and deriving the MPI pipeline model.
+I used ChatGPT Codex to help interpret the assignment, organize the repository and generate the initial C++ and CUDA implementations. Its assistance included the sequential and OpenMP versions, MPI and hybrid pipeline, GPU reductions, test oracle, timing scripts, pipeline model, graphs and report text.
 
-The assistant initially attempted to build MPI using the workspace's mpicxx, assuming the wrapper indicated a usable SDK. The build failed because mpi.h was absent. The assistant identified the missing headers from the compiler output and used a temporary Open MPI ABI adapter solely for hosted smoke tests. The repository builds against the normal MPI SDK. The hosted smoke measurements identify their environment and should be replaced by my own run before submission.
+I also asked Codex to inspect the existing implementation, set up the tools in Ubuntu under WSL2, run tests and measurements on my laptop, investigate profiling and prepare the repository and PDF. These were assistant-operated runs. The earlier hosted smoke tests were separate and were excluded from the laptop analysis.
 
-Before handing in the project, I will record the tests and measurements I personally ran, update the tools and usage described here, and verify that I can explain and modify each code path during the defense.
+One error was in the AI-generated benchmark script. It created an environment containing OMP_NUM_THREADS and wrote that number to the log, but the subprocess call did not pass the environment to the executable. The command log alone could therefore suggest that a thread sweep had happened even if every trial used the default team size. Codex caught this by comparing the environment setup with the actual subprocess call during review. It added env=env before running the laptop sweep and also excluded the sequential baseline from the tile-size selection.
+
+Codex assisted with interpreting the measured data and drafting this disclosure. The results document automated checks, not a personal live demonstration. I remain responsible for reviewing the implementation, explaining its limits and making changes during the defense.

@@ -1,0 +1,27 @@
+Generating SQLite file logs/gpu/profile/cuda_tile.sqlite from logs/gpu/profile/cuda_tile.nsys-rep
+Processing [logs/gpu/profile/cuda_tile.sqlite] with [/home/adamd/.local/opt/ce403-nsys/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls   Avg (ns)    Med (ns)   Min (ns)  Max (ns)   StdDev (ns)           Name         
+ --------  ---------------  ---------  ----------  ----------  --------  ---------  -----------  ----------------------
+     86.9        236717580          5  47343516.0      7172.0      3245  236689375  105847553.1  cudaMalloc            
+      8.5         23271553          1  23271553.0  23271553.0  23271553   23271553          0.0  cudaEventSynchronize  
+      3.5          9541130        834     11440.2      6932.0      5079    2967117     102839.3  cudaLaunchKernel      
+      0.3           897411          3    299137.0    147880.0     64074     685457     337176.8  cudaMemcpy            
+      0.3           699079          2    349539.5    349539.5      1953     697126     491561.5  cudaEventCreate       
+      0.2           444881          2    222440.5    222440.5     11188     433693     298756.2  cudaMemset            
+      0.2           424268          2    212134.0    212134.0     11338     412930     283968.4  cudaEventRecord       
+      0.1           338790          5     67758.0      2604.0      1783     322564     142482.1  cudaFree              
+      0.0             4878          1      4878.0      4878.0      4878       4878          0.0  cuModuleGetLoadingMode
+      0.0             3276          2      1638.0      1638.0       401       2875       1749.4  cudaEventDestroy      
+
+Processing [logs/gpu/profile/cuda_tile.sqlite] with [/home/adamd/.local/opt/ce403-nsys/opt/nvidia/nsight-systems/2026.1.3/target-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                       Name                                      
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  -------------------------------------------------------------------------------
+    100.0         28090448        833   33722.0   36534.0      9406     59825      15333.4  tile_wave(Config, int, int, int *, int *, const char *, const char *, Result *)
+      0.0             1855          1    1855.0    1855.0      1855      1855          0.0  finalize(const Result *, int, Result *)                                        
+

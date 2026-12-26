@@ -41,7 +41,7 @@ bin/cuda_tile 2000 3000 6 32
 bin/cuda_opt 2000 3000 6 32
 ```
 
-For ID 0 at 10 × 10, expect `best=4 i=3 j=5 checksum=53`. For ID 6 on the same size, expect `best=6 i=9 j=7 checksum=69`. Times vary each run.
+For ID 0 at 10 x 10, expect `best=4 i=3 j=5 checksum=53`. For ID 6 on the same size, expect `best=6 i=9 j=7 checksum=69`. Times vary each run.
 
 ## Run the project on your hardware
 
@@ -67,7 +67,39 @@ python3 report.py logs/final CE403_Report.pdf --profile-notes profile-notes.txt
 
 With two hosts, set the launcher to place one rank on each host, run `bin/pingpong` and save the between-node CSV separately. The report generator's pipeline model uses the ping-pong fit from its main dataset. This is an ideal stage model that omits fill and drain effects beyond stage count, short last-block detail, collective costs and differences among MPI protocols.
 
-Update the AI usage appendix with your own observations. Review the plots and model against your measurements, commit your source and raw logs, share the repository with the instructor, and use the defense notes to prepare the demo. The dates in the distributed brief conflict, so check the active deadline in the course system or with the instructor.
+## Laptop submission for ID 6
+
+The report uses logs/cpu, logs/cpu/check-model and logs/gpu. The CPU metadata capture preceded toolkit installation. Ubuntu's mpirun --version returned a help-file error. See logs/cpu/mpi-version.txt for ompi_info output. The toolkit is recorded in the GPU dataset. For a clean repeat on the RTX 4060 Laptop GPU, run these commands from the project directory in Ubuntu WSL2.
+
+```bash
+export LD_LIBRARY_PATH=/usr/lib/wsl/lib:${LD_LIBRARY_PATH:-}
+export CUDAFLAGS='-O3 -std=c++17 -lineinfo -arch=sm_89'
+export MPIEXEC='mpirun --bind-to none'
+make -j3 all
+make measure-cpu OUT=logs/repeat
+make measure-gpu OUT=logs/repeat
+```
+
+Use a new OUT directory on each repeat. The targets include public tests, randomized small cases and a separate ID 6 correctness comparison at 100000 by 100000. The latter checks results only. Timing sweeps use 20000 by 20000 except for weak scaling. Each point gets five trials. The hybrid comparison uses a single full-height block to expose the whole tile wavefront on one rank. Pure MPI uses height 128. The extra four-rank check uses height 10 from the original fitted model. See verification/ for test summaries.
+
+### Reproduce the submitted PDF and profile
+
+Regenerate the PDF and its five figures from the committed logs in the project root.
+
+```bash
+python3 report.py logs/cpu CE403_Report.pdf --gpu-logs logs/gpu --profile-notes profile-notes.txt
+```
+
+The laptop used Ubuntu 26.04 with Open MPI 5.0.10, GCC 15.2, CUDA 12.4, Nsight Systems 2026.1.3 and Nsight Compute 2024.1.1. The Ubuntu 2023 Systems package returned API events only on this system. For the recorded kernel traces, the NVIDIA WSL package was extracted under the WSL user's local opt directory. With that CLI on PATH, repeat the profile separately from benchmarks.
+
+```bash
+export PATH="$HOME/.local/opt/ce403-nsys/opt/nvidia/nsight-systems/2026.1.3/bin:$PATH"
+bash profile_cuda.sh logs/repeat/profile 20000 20000 48 cuda_tile
+```
+
+The script records five Systems traces and exports per-trial SQLite data and timeline.csv before attempting Compute. On this laptop the driver denied hardware counters. The final command may exit with an error for that reason. The raw message is in logs/gpu/profile/ncu.csv. All timing claims use the successful Systems traces or the separate benchmark CSVs. Profile notes describe the submitted run only. Update those notes before using different measurements.
+
+The ZIP includes CE403_ID6.bundle. To restore the full Git history, run `git clone CE403_ID6.bundle ../CE403_restored` from the extracted directory. The bundle preserves executable permissions. If running directly from the ZIP extraction, invoke shell scripts with bash.
 
 ## Source map
 
@@ -81,6 +113,3 @@ Update the AI usage appendix with your own observations. Review the plots and mo
 | `gpu.cu` | CUDA kernels and device-side reductions |
 | `verify.py` | Public cases and independent small-matrix checks |
 | `benchmark.py`, `report.py` | Reproducible measurements, plots and PDF |
-| `verification/`, `logs/workspace-smoke/` | Preliminary hosted checks with environment metadata |
-
-The included PDF is a workspace draft. The workspace had no CUDA toolkit or GPU, and its MPI wrapper lacked development headers. A temporary adapter linked the workspace MPI tests against its Open MPI runtime. The adapter is outside the submission. The supplied Makefile targets the normal SDK.

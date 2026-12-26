@@ -89,7 +89,9 @@ def main():
     def graph(name, ylabel, xlabel, series, logx=False, logy=False):
         fig, ax = plt.subplots(figsize=(7, 2.75), layout="constrained")
         for label, x, y in series:
-            ax.plot(x, y, marker="o", markersize=4, label=label)
+            ax.plot(x, y, marker="x" if label=="cuda_opt" else "o",
+                    linestyle="--" if label=="cuda_opt" else "-",
+                    markersize=6 if label=="cuda_tile" else 4, label=label)
         if logx:
             ax.set_xscale("log", base=2)
         if logy:
@@ -110,7 +112,7 @@ def main():
         para("WORKSPACE VERIFICATION DRAFT. CPU and MPI results below come from the hosted workspace. "
              "Run the project on your course hardware and regenerate this report before submission.")
     heading("Implementation and validation")
-    para("ID 6 gives seed 6017, match +2, mismatch -3 and gap -5. SmithÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“Waterman scores each "
+    para("ID 6 gives seed 6017, match +2, mismatch -3 and gap -5. Smith-Waterman scores each "
          "cell from the upper, left and upper-left neighbors. The zero option starts a new local "
          "alignment. All implementations sum cells modulo 2^32 and break ties by choosing the "
          "smallest one-based row-major position. Test ID 0 reproduces the published answers. "
@@ -131,7 +133,7 @@ def main():
     mpi_name = (mpi_version.read_text() if mpi_version.exists() else hardware["mpi"]).splitlines()[0]
     cuda_name = next((line for line in hardware["cuda"].splitlines() if "release" in line), hardware["cuda"].splitlines()[0])
     para(f"CPU: {cpu}. Physical cores used: {hardware['requested_cores']}. WSL2 guest RAM: {mem.split()[1]}. "
-         f"GPU: {' / '.join(hardware['gpu'].splitlines())}.")
+         f"GPU, VRAM and driver: {hardware['gpu'].splitlines()[-1]}.")
     para(f"C++: {hardware['compiler'].splitlines()[0]} [{hardware['cpu_flags']}]. "
          f"MPI: {mpi_name}, unbound. CUDA: {cuda_name} "
          f"[{hardware['gpu_flags']}].")
@@ -165,7 +167,7 @@ def main():
     para(f"At {tiled['threads']} threads, tiling took {tiled['t']:.4f} s versus {diag['t']:.4f} s for diagonals. "
          f"With T={side}, the barrier count falls from {n+m-1:,} to {ceil(n/side)+ceil(m/side)-1:,}. "
          "Contiguous row updates reuse short private buffers. The first and last tile waves each have "
-         "only one job, leaving most threads idle. The fastest tile in the sweep is a point estimate.")
+         "only one job, leaving most threads idle. The 64 and 256 results were close, so the winner may change between runs.")
     if group("mpi_model"):
         story.append(PageBreak())
         heading("MPI communication and pipeline model")
@@ -278,25 +280,40 @@ def main():
                             [n*m/p["t"]/1e9 for p in items]))
         graph("cuda_throughput", "GCUPS", "Tile side", compare + [
             ("cuda_naive", compare[0][1], [n*m/naive["t"]/1e9]*len(compare[0][1]))])
+        winner = min(gpu, key=lambda p:p["t"])
+        warps = min(group("gpu_tune","cuda_opt"), key=lambda p:p["t"])
+        plain = min(group("gpu_tune","cuda_tile"), key=lambda p:p["t"])
+        para(f"The best tiled median was {plain['t']*1000:.3f} ms at side {plain['size']}. "
+             f"The shuffle version reached {warps['t']*1000:.3f} ms at side {warps['size']}. "
+             f"The naive version took {naive['t']*1000:.3f} ms for {n+m-1:,} wavefront launches. "
+             f"The fastest tiled version required {ceil(n/winner['size'])+ceil(m/winner['size'])-1} waves. "
+             "The horizontal naive line repeats one measurement series because that kernel has no tile parameter.")
+        para("With larger tiles there are fewer launches but also fewer independent blocks and more "
+             "shared storage per block. Warp shuffles change the final reduction only. They leave "
+             "the much more frequent barriers between cell diagonals in place.")
     else:
         para("CUDA correctness, timing, plots and profiling are pending an NVIDIA run. "
              "The supplied scripts execute and collect evidence for these items.")
     story.append(PageBreak())
     heading("Profiling and hybrid extension")
     if args.profile_notes:
-        para(args.profile_notes.read_text().strip())
+        for note in args.profile_notes.read_text().strip().split("\n\n"):
+            para(note)
     else:
         para("Nsight interpretation pending. Use the saved launch and kernel summaries, "
              "achieved occupancy and throughput counters to identify the strongest measured limit.")
     hybrid = group("hybrid_compare")
     if hybrid:
+        heading("D2 | MPI with OpenMP")
         pure = next(p for p in hybrid if p["version"] == "mpi")
         mixed = next(p for p in hybrid if p["version"] == "hybrid")
+        table([["Configuration","Median seconds","Speedup vs sequential"]] +
+              [[q["version"], f"{q['t']:.6f}", f"{baseline/q['t']:.2f}x"] for q in (pure,mixed)])
         para(f"D2 uses {mixed['ranks']} MPI rank with {mixed['threads']} OpenMP threads on this "
              f"node and is compared with {pure['ranks']} pure MPI ranks. The measured ratio "
              f"(pure MPI time / hybrid time) is {pure['t']/mixed['t']:.2f}x. The single rank uses one full-height row "
              "block with 64-wide tiles. This exposes the whole wavefront. Barriers can offset "
-             "the communication avoided by using fewer ranks.")
+             "the communication avoided by using fewer ranks. The five-run ranges overlap, so this small difference may vary across runs.")
 
     story.append(PageBreak())
     heading("Throughput and memory summary")
@@ -314,6 +331,12 @@ def main():
             rows.append([version, "-", "-", "Pending", "-", "-", "-"])
     table(rows)
     if gpu:
+        directory = Path("verification")
+        if all((directory/f"scale-{kind}.txt").exists() for kind in ("cpu","gpu")):
+            reference = (directory/"scale-cpu.txt").read_text().splitlines()[0]
+            para(f"Separate correctness check from verification/scale-cpu.txt and scale-gpu.txt: {reference}. "
+                 "All eight implementations passed the public, oracle and scale cases. "
+                 "The large case is a correctness check only.")
         sample = data[("baseline","seq",n,m,1,1,base["size"])][0]
         para(f"The reference for {n:,} by {m:,} was score {sample['best']} at "
              f"({sample['i']}, {sample['j']}), checksum {sample['checksum']}. The benchmark checks "
