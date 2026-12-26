@@ -1,0 +1,4 @@
+100000 x 100000 ID 6 sequential reference (best, i, j, checksum) (41, 93421, 93170, 529191572)
+cuda_naive: 33 cases passed
+cuda_tile: 33 cases passed
+cuda_opt: 33 cases passed

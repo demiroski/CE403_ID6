@@ -1,0 +1,16 @@
+/usr/bin/nvcc
+/usr/bin/ncu
+/usr/bin/nsys
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2024 NVIDIA Corporation
+Built on Thu_Mar_28_02:18:24_PDT_2024
+Cuda compilation tools, release 12.4, V12.4.131
+Build cuda_12.4.r12.4/compiler.34097967_0
+NVIDIA Nsight Systems version 2023.4.4.54-234433681190v0
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2024 NVIDIA Corporation
+Version 2024.1.1.0 (build 33998838) (public-release)
+GPU 0: NVIDIA GeForce RTX 4060 Laptop GPU (UUID: GPU-e6677ca9-e3a0-90d2-0e2a-f86801a0efa9)
+nvcc -O3 -std=c++17 -lineinfo -arch=sm_89 -DGPU_VERSION=0 gpu.cu -o bin/cuda_naive
+nvcc -O3 -std=c++17 -lineinfo -arch=sm_89 -DGPU_VERSION=1 gpu.cu -o bin/cuda_tile
+nvcc -O3 -std=c++17 -lineinfo -arch=sm_89 -DGPU_VERSION=2 gpu.cu -o bin/cuda_opt

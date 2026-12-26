@@ -1,0 +1,220 @@
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_naive 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.350454742
+PEAK_RSS_KIB=109052
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_naive 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.310839294
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_naive 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.372903931
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_naive 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.347474945
+PEAK_RSS_KIB=109040
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_naive 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.372486145
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.055571201
+PEAK_RSS_KIB=109056
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.065775681
+PEAK_RSS_KIB=109152
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.056016830
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.061817856
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.056332226
+PEAK_RSS_KIB=109052
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.061385727
+PEAK_RSS_KIB=109168
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.056696991
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.055828449
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.062570496
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.057782398
+PEAK_RSS_KIB=109148
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.049442719
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.050548862
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.051008865
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.049191936
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.048713440
+PEAK_RSS_KIB=109048
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.051127392
+PEAK_RSS_KIB=108960
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.050885441
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.048496574
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.049751839
+PEAK_RSS_KIB=108816
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.048421886
+PEAK_RSS_KIB=109044
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.034052258
+PEAK_RSS_KIB=109048
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.030950399
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.031175327
+PEAK_RSS_KIB=109052
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.032141312
+PEAK_RSS_KIB=109176
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.030995457
+PEAK_RSS_KIB=109056
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.033001537
+PEAK_RSS_KIB=109108
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.033826817
+PEAK_RSS_KIB=108984
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.031338495
+PEAK_RSS_KIB=109312
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.031003967
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 48
+best=32 i=3249 j=19698 checksum=364905274 time=0.031236095
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.051704674
+PEAK_RSS_KIB=109052
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049628895
+PEAK_RSS_KIB=108900
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049893375
+PEAK_RSS_KIB=108968
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049039360
+PEAK_RSS_KIB=109052
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049230846
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049542145
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.050812832
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.049568542
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.048782337
+PEAK_RSS_KIB=109072
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.051041279
+PEAK_RSS_KIB=108928
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049037216
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049790977
+PEAK_RSS_KIB=109184
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049928192
+PEAK_RSS_KIB=108840
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049470367
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_tile 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.048734978
+PEAK_RSS_KIB=109004
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.050922367
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.048833534
+PEAK_RSS_KIB=109028
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049199104
+PEAK_RSS_KIB=109100
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.049615871
+PEAK_RSS_KIB=109180
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/cuda_opt 20000 20000 6 96
+best=32 i=3249 j=19698 checksum=364905274 time=0.050724865
+PEAK_RSS_KIB=108964
+
