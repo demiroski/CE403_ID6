@@ -50,7 +50,7 @@ def main():
             cpu += "\nModel name: " + model.group(1)
 
     hardware = {
-        "system": platform.platform(), "logical_cpus": os.cpu_count(),
+        "launcher": mpi, "affinity": sorted(os.sched_getaffinity(0)), "system": platform.platform(), "logical_cpus": os.cpu_count(),
         "requested_cores": args.cores, "cpu": cpu,
         "system_memory": metadata(["free", "-h"]),
         "gpu": metadata(["nvidia-smi", "--query-gpu=name,memory.total,driver_version", "--format=csv"]),
@@ -88,7 +88,7 @@ def main():
             for trial in range(1, 6):
                 log.write(f"OMP_NUM_THREADS={threads} {shlex.join(command)}\n")
                 log.flush()
-                run_output = subprocess.run(command, text=True, capture_output=True)
+                run_output = subprocess.run(command, text=True, capture_output=True, env=env)
                 log.write(run_output.stdout + run_output.stderr + "\n")
                 log.flush()
                 run_output.check_returncode()
@@ -110,7 +110,7 @@ def main():
                 tuning = list(csv.DictReader(measured))
             from statistics import median
             tile = min([16, 32, 64, 128, 256], key=lambda size: median(
-                float(row["seconds"]) for row in tuning if int(row["size"]) == size))
+                float(row["seconds"]) for row in tuning if row["suite"] == "omp_tune" and int(row["size"]) == size))
             for threads in levels:
                 run("omp_scale", "omp_diag", threads=threads)
                 run("omp_scale", "omp_tile", threads=threads, size=tile)
@@ -127,7 +127,7 @@ def main():
                 run("mpi_strong", "mpi", ranks=ranks, size=128)
                 run("mpi_weak", "mpi", cols=max(1, m // args.cores) * ranks, ranks=ranks, size=128)
             run("hybrid_compare", "mpi", ranks=args.cores, size=128)
-            run("hybrid_compare", "hybrid", ranks=1, threads=args.cores, size=128)
+            run("hybrid_compare", "hybrid", ranks=1, threads=args.cores, size=n)  # One rank needs no pipeline cuts.
 
         if gpu:
             run("gpu_compare", "cuda_naive", size=32)

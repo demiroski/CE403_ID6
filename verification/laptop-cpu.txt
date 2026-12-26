@@ -1,0 +1,5 @@
+seq: 32 cases passed
+omp_diag: 32 cases passed
+omp_tile: 32 cases passed
+mpi: 32 cases passed
+hybrid: 32 cases passed
