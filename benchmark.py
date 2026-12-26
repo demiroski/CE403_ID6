@@ -21,7 +21,7 @@ def main():
     parser.add_argument("--m", default=6000, type=int)
     parser.add_argument("--cores", default=os.cpu_count(), type=int,
                         help="Available physical CPU cores")
-    parser.add_argument("--mode", choices=("omp", "cpu", "gpu", "all"), default="all")
+    parser.add_argument("--mode", choices=("omp", "cpu", "gpu", "all", "check-model"), default="all")
     args = parser.parse_args()
     if min(args.n, args.m, args.cores) < 1:
         parser.error("N, M and cores must be positive")
@@ -55,7 +55,7 @@ def main():
         "system_memory": metadata(["free", "-h"]),
         "gpu": metadata(["nvidia-smi", "--query-gpu=name,memory.total,driver_version", "--format=csv"]),
         "compiler": metadata(shlex.split(os.environ.get("CXX", "g++")) + ["--version"]),
-        "mpi": metadata(mpi + ["--version"]),
+        "mpi": metadata(["ompi_info", "--version"]) if Path("/usr/bin/ompi_info").exists() else metadata(mpi + ["--version"]),
         "cuda": metadata(shlex.split(os.environ.get("NVCC", "nvcc")) + ["--version"]),
         "cpu_flags": os.environ.get("CXXFLAGS", "-O3 -std=c++17 -Wall -Wextra"),
         "gpu_flags": os.environ.get("CUDAFLAGS", "-O3 -std=c++17 -lineinfo"),
@@ -101,6 +101,10 @@ def main():
                 output.flush()
             print(suite, version, rows, cols, ranks, threads, size, flush=True)
 
+        if args.mode == "check-model":
+            # Re-test the integer optimum from the laptop fit.
+            run("mpi_model", "mpi", ranks=min(args.cores, 4, m), size=10)
+            return
         if args.mode != "gpu":
             run("baseline", "seq")
             for tile in [16, 32, 64, 128, 256]:

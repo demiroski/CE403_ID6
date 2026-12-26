@@ -1,0 +1,871 @@
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/seq 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.572161956
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/seq 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.625616046
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/seq 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.550654877
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/seq 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.550412715
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/seq 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.545080242
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.161181295
+PEAK_RSS_KIB=12160
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.157616748
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.158538358
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.156501784
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.159865822
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.147672085
+PEAK_RSS_KIB=11776
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.150743688
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.139937108
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.159615801
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 32
+best=32 i=3249 j=19698 checksum=364905274 time=0.149105696
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.140365577
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.140042623
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.143780400
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.145644611
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.155182880
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.152990433
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.148176694
+PEAK_RSS_KIB=12160
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.150100261
+PEAK_RSS_KIB=11776
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.143070685
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.147642663
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.145279194
+PEAK_RSS_KIB=11776
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.142483293
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.145173625
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.141940333
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.140511757
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=1.347066589
+PEAK_RSS_KIB=11904
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=1.395875995
+PEAK_RSS_KIB=11904
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=1.335875523
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=1.339135302
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=1.424113447
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.579011297
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.564759187
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.569690866
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.549922156
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=1 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.546589906
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.711926696
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.739122184
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.710962200
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.724137768
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.751924379
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.284485713
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.283946675
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.284506146
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.337084454
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=2 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.347207503
+PEAK_RSS_KIB=11648
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.563449183
+PEAK_RSS_KIB=11776
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.482507193
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.480944110
+PEAK_RSS_KIB=11904
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.484427584
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.430529527
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.218248728
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.191565402
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.204198612
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.165230848
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=4 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.213367359
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.310156472
+PEAK_RSS_KIB=11904
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.315970819
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.314159822
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.345837758
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_diag 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.315931696
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.145709670
+PEAK_RSS_KIB=12160
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.146100799
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.149754737
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.140086040
+PEAK_RSS_KIB=12032
+
+OMP_NUM_THREADS=8 /usr/bin/python3 memory.py bin/omp_tile 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.141511875
+PEAK_RSS_KIB=12032
+
+mpirun --bind-to none -np 2 bin/pingpong
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.257302506
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21112
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.233183252
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=21436
+PEAK_RSS_KIB=21160
+PEAK_RSS_KIB=20760
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.246102885
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21240
+PEAK_RSS_KIB=21248
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.213840341
+PEAK_RSS_KIB=20908
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=21100
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 16
+best=32 i=3249 j=19698 checksum=364905274 time=0.277659677
+PEAK_RSS_KIB=20884
+PEAK_RSS_KIB=21032
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21232
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.208474221
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21248
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.252802684
+PEAK_RSS_KIB=21292
+PEAK_RSS_KIB=21216
+PEAK_RSS_KIB=21112
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.221333034
+PEAK_RSS_KIB=21420
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20720
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.208901744
+PEAK_RSS_KIB=21032
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21036
+PEAK_RSS_KIB=21036
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 64
+best=32 i=3249 j=19698 checksum=364905274 time=0.254820666
+PEAK_RSS_KIB=20992
+PEAK_RSS_KIB=21204
+PEAK_RSS_KIB=21032
+PEAK_RSS_KIB=21128
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.218810299
+PEAK_RSS_KIB=20732
+PEAK_RSS_KIB=21164
+PEAK_RSS_KIB=20896
+PEAK_RSS_KIB=21132
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.241859007
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20876
+PEAK_RSS_KIB=20748
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.273642732
+PEAK_RSS_KIB=21292
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20644
+PEAK_RSS_KIB=21072
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.248395144
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21244
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.262818527
+PEAK_RSS_KIB=20816
+PEAK_RSS_KIB=20588
+PEAK_RSS_KIB=21132
+PEAK_RSS_KIB=20912
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.269249415
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21416
+PEAK_RSS_KIB=21008
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.238181656
+PEAK_RSS_KIB=20676
+PEAK_RSS_KIB=21168
+PEAK_RSS_KIB=20736
+PEAK_RSS_KIB=20720
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.283431657
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20984
+PEAK_RSS_KIB=21028
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.224390359
+PEAK_RSS_KIB=20908
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=20732
+PEAK_RSS_KIB=20736
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 256
+best=32 i=3249 j=19698 checksum=364905274 time=0.291582464
+PEAK_RSS_KIB=20592
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20908
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 512
+best=32 i=3249 j=19698 checksum=364905274 time=0.225677592
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=21164
+PEAK_RSS_KIB=21288
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 512
+best=32 i=3249 j=19698 checksum=364905274 time=0.237591771
+PEAK_RSS_KIB=21100
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20464
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 512
+best=32 i=3249 j=19698 checksum=364905274 time=0.234722826
+PEAK_RSS_KIB=21000
+PEAK_RSS_KIB=20832
+PEAK_RSS_KIB=21232
+PEAK_RSS_KIB=21116
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 512
+best=32 i=3249 j=19698 checksum=364905274 time=0.285886462
+PEAK_RSS_KIB=20984
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21104
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 512
+best=32 i=3249 j=19698 checksum=364905274 time=0.263585308
+PEAK_RSS_KIB=20904
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20900
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 1024
+best=32 i=3249 j=19698 checksum=364905274 time=0.318442728
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21220
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 1024
+best=32 i=3249 j=19698 checksum=364905274 time=0.286733919
+PEAK_RSS_KIB=21232
+PEAK_RSS_KIB=21380
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=21336
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 1024
+best=32 i=3249 j=19698 checksum=364905274 time=0.302531423
+PEAK_RSS_KIB=21116
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21268
+PEAK_RSS_KIB=21116
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 1024
+best=32 i=3249 j=19698 checksum=364905274 time=0.262716688
+PEAK_RSS_KIB=21164
+PEAK_RSS_KIB=21232
+PEAK_RSS_KIB=20988
+PEAK_RSS_KIB=21232
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 1024
+best=32 i=3249 j=19698 checksum=364905274 time=0.264037039
+PEAK_RSS_KIB=21240
+PEAK_RSS_KIB=21424
+PEAK_RSS_KIB=20884
+PEAK_RSS_KIB=21100
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 4096
+best=32 i=3249 j=19698 checksum=364905274 time=0.377283179
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21160
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21032
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 4096
+best=32 i=3249 j=19698 checksum=364905274 time=0.370034365
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21244
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 4096
+best=32 i=3249 j=19698 checksum=364905274 time=0.369713349
+PEAK_RSS_KIB=21032
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20900
+PEAK_RSS_KIB=21028
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 4096
+best=32 i=3249 j=19698 checksum=364905274 time=0.330960336
+PEAK_RSS_KIB=20712
+PEAK_RSS_KIB=21176
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21240
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 4096
+best=32 i=3249 j=19698 checksum=364905274 time=0.324032236
+PEAK_RSS_KIB=21160
+PEAK_RSS_KIB=20984
+PEAK_RSS_KIB=21228
+PEAK_RSS_KIB=20464
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.761444992
+PEAK_RSS_KIB=21192
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.730682268
+PEAK_RSS_KIB=21448
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.740951121
+PEAK_RSS_KIB=21064
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.733197223
+PEAK_RSS_KIB=21192
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.735324351
+PEAK_RSS_KIB=21120
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 2500 6 128
+best=29 i=17496 j=1763 checksum=45546000 time=0.091108622
+PEAK_RSS_KIB=20936
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 2500 6 128
+best=29 i=17496 j=1763 checksum=45546000 time=0.094149057
+PEAK_RSS_KIB=21060
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 2500 6 128
+best=29 i=17496 j=1763 checksum=45546000 time=0.092876742
+PEAK_RSS_KIB=21120
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 2500 6 128
+best=29 i=17496 j=1763 checksum=45546000 time=0.093987755
+PEAK_RSS_KIB=20808
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/mpi 20000 2500 6 128
+best=29 i=17496 j=1763 checksum=45546000 time=0.090245501
+PEAK_RSS_KIB=21060
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.385028125
+PEAK_RSS_KIB=21192
+PEAK_RSS_KIB=20936
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.421708445
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20720
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.390853561
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21192
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.424380924
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.454582776
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21104
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 5000 6 128
+best=29 i=10616 j=2512 checksum=91225043 time=0.097791409
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21104
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 5000 6 128
+best=29 i=10616 j=2512 checksum=91225043 time=0.103986127
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21248
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 5000 6 128
+best=29 i=10616 j=2512 checksum=91225043 time=0.095927090
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 5000 6 128
+best=29 i=10616 j=2512 checksum=91225043 time=0.093909082
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 2 /usr/bin/python3 memory.py bin/mpi 20000 5000 6 128
+best=29 i=10616 j=2512 checksum=91225043 time=0.103724943
+PEAK_RSS_KIB=20936
+PEAK_RSS_KIB=20992
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.229205069
+PEAK_RSS_KIB=21132
+PEAK_RSS_KIB=21440
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20720
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.229215157
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21144
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21316
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.238315268
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=21004
+PEAK_RSS_KIB=21104
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.226865372
+PEAK_RSS_KIB=21036
+PEAK_RSS_KIB=20876
+PEAK_RSS_KIB=21232
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.259458439
+PEAK_RSS_KIB=21304
+PEAK_RSS_KIB=20980
+PEAK_RSS_KIB=21036
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 10000 6 128
+best=29 i=10616 j=2512 checksum=182362407 time=0.129840236
+PEAK_RSS_KIB=20860
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20732
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 10000 6 128
+best=29 i=10616 j=2512 checksum=182362407 time=0.124199696
+PEAK_RSS_KIB=20944
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=20844
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 10000 6 128
+best=29 i=10616 j=2512 checksum=182362407 time=0.149328811
+PEAK_RSS_KIB=20792
+PEAK_RSS_KIB=21092
+PEAK_RSS_KIB=21036
+PEAK_RSS_KIB=20984
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 10000 6 128
+best=29 i=10616 j=2512 checksum=182362407 time=0.112756445
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20936
+PEAK_RSS_KIB=20996
+PEAK_RSS_KIB=20908
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 10000 6 128
+best=29 i=10616 j=2512 checksum=182362407 time=0.155705395
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=20780
+PEAK_RSS_KIB=20648
+PEAK_RSS_KIB=20996
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.159293435
+PEAK_RSS_KIB=20840
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21308
+PEAK_RSS_KIB=21084
+PEAK_RSS_KIB=21260
+PEAK_RSS_KIB=21116
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.161130568
+PEAK_RSS_KIB=20716
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20956
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21248
+PEAK_RSS_KIB=20884
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.174239088
+PEAK_RSS_KIB=20704
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20884
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20676
+PEAK_RSS_KIB=21356
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21112
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.151334542
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20860
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21228
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.150547873
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=20736
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20992
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20864
+PEAK_RSS_KIB=20592
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.162302034
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21116
+PEAK_RSS_KIB=20988
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20808
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20976
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.146958797
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20936
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20716
+PEAK_RSS_KIB=21192
+PEAK_RSS_KIB=21148
+PEAK_RSS_KIB=21104
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.163089498
+PEAK_RSS_KIB=20864
+PEAK_RSS_KIB=20716
+PEAK_RSS_KIB=20592
+PEAK_RSS_KIB=21096
+PEAK_RSS_KIB=20956
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20468
+PEAK_RSS_KIB=20840
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.172412031
+PEAK_RSS_KIB=21060
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=21316
+PEAK_RSS_KIB=20964
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=21104
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.163190184
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=21232
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=20808
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=20592
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20592
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.156903270
+PEAK_RSS_KIB=20864
+PEAK_RSS_KIB=21048
+PEAK_RSS_KIB=20968
+PEAK_RSS_KIB=20972
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=21136
+PEAK_RSS_KIB=20900
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.161623589
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20864
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20760
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=20860
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.159725984
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20992
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20992
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20800
+PEAK_RSS_KIB=20972
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.160217529
+PEAK_RSS_KIB=20600
+PEAK_RSS_KIB=20808
+PEAK_RSS_KIB=21068
+PEAK_RSS_KIB=20992
+PEAK_RSS_KIB=21052
+PEAK_RSS_KIB=20804
+PEAK_RSS_KIB=20684
+PEAK_RSS_KIB=20592
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 8 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 128
+best=32 i=3249 j=19698 checksum=364905274 time=0.160841030
+PEAK_RSS_KIB=20720
+PEAK_RSS_KIB=20668
+PEAK_RSS_KIB=20716
+PEAK_RSS_KIB=20716
+PEAK_RSS_KIB=20988
+PEAK_RSS_KIB=20844
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20848
+
+OMP_NUM_THREADS=8 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/hybrid 20000 20000 6 20000
+best=32 i=3249 j=19698 checksum=364905274 time=0.163738317
+PEAK_RSS_KIB=21836
+
+OMP_NUM_THREADS=8 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/hybrid 20000 20000 6 20000
+best=32 i=3249 j=19698 checksum=364905274 time=0.157786440
+PEAK_RSS_KIB=21712
+
+OMP_NUM_THREADS=8 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/hybrid 20000 20000 6 20000
+best=32 i=3249 j=19698 checksum=364905274 time=0.141400291
+PEAK_RSS_KIB=21888
+
+OMP_NUM_THREADS=8 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/hybrid 20000 20000 6 20000
+best=32 i=3249 j=19698 checksum=364905274 time=0.118629438
+PEAK_RSS_KIB=21712
+
+OMP_NUM_THREADS=8 mpirun --bind-to none -np 1 /usr/bin/python3 memory.py bin/hybrid 20000 20000 6 20000
+best=32 i=3249 j=19698 checksum=364905274 time=0.153409317
+PEAK_RSS_KIB=21712
+

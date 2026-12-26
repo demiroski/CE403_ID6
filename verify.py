@@ -51,13 +51,17 @@ def main():
     parser.add_argument("--omp-only", action="store_true")
     parser.add_argument("--cuda", action="store_true")
     parser.add_argument("--large", action="store_true", help="Run the largest public case on every backend")
+    parser.add_argument("--scale-check", action="store_true", help="Also compare at 10 billion cells for ID 6")
+    parser.add_argument("--gpu-only", action="store_true", help="Check only CUDA against the same references")
     args = parser.parse_args()
     env = dict(os.environ, OMP_NUM_THREADS="3", OMP_DYNAMIC="FALSE")
     launcher = shlex.split(env.get("MPIEXEC", "mpirun"))
     backends = [([], name) for name in ["seq", "omp_diag", "omp_tile"]]
     if not args.omp_only:
         backends += [(launcher + ["-np", "3"], name) for name in ["mpi", "hybrid"]]
-    if args.cuda:
+    if args.gpu_only:
+        backends = []
+    if args.cuda or args.gpu_only:
         backends += [([], name) for name in ["cuda_naive", "cuda_tile", "cuda_opt"]]
     rng = random.Random(403)
     cases = [(n, m, 0, 17, expected) for (n, m), expected in PUBLIC.items()
@@ -66,10 +70,19 @@ def main():
     shapes += [(rng.randint(2, 30), rng.randint(2, 40)) for _ in range(8)]
     cases += [(n, m, student, 7 if n < 32 else 65, reference(n, m, student))
               for n, m in shapes for student in (0, 6)]
+    if args.scale_check:
+        expected = result(subprocess.check_output(["bin/seq","100000","100000","6"], text=True))
+        print("100000 x 100000 ID 6 sequential reference (best, i, j, checksum)", expected)
+        cases.append((100000, 100000, 6, 64, expected))
     for prefix, backend in backends:
         for n, m, student, tile, expected in cases:
             command = prefix + [f"bin/{backend}", str(n), str(m), str(student), str(tile)]
-            observed = result(subprocess.check_output(command, env=env, text=True))
+            run_env = env
+            if args.scale_check and n == 100000:
+                run_env = dict(env, OMP_NUM_THREADS="8")
+                if backend == "hybrid":
+                    command = launcher + ["-np", "1", "bin/hybrid", "100000", "100000", "6", "100000"]
+            observed = result(subprocess.check_output(command, env=run_env, text=True))
             if observed != expected:
                 raise SystemExit(f"{command}: expected {expected}; got {observed}")
         print(f"{backend}: {len(cases)} cases passed")

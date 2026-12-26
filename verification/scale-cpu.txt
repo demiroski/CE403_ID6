@@ -1,0 +1,6 @@
+100000 x 100000 ID 6 sequential reference (best, i, j, checksum) (41, 93421, 93170, 529191572)
+seq: 33 cases passed
+omp_diag: 33 cases passed
+omp_tile: 33 cases passed
+mpi: 33 cases passed
+hybrid: 33 cases passed

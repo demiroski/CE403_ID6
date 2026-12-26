@@ -37,6 +37,12 @@ def main():
                     continue
                 key = (row["suite"], row["version"], *(int(row[k]) for k in ("n","m","ranks","threads","size")))
                 data[key].append(row)
+    extra = args.logs / "check-model" / "runs.csv"
+    if extra.exists():
+        with extra.open() as stream:
+            for row in csv.DictReader(stream):
+                key = (row["suite"], row["version"], *(int(row[k]) for k in ("n","m","ranks","threads","size")))
+                data[key].append(row)
     points = []
     for (suite, version, n, m, ranks, threads, size), rows in data.items():
         if len(rows) < 5:
@@ -104,7 +110,7 @@ def main():
         para("WORKSPACE VERIFICATION DRAFT. CPU and MPI results below come from the hosted workspace. "
              "Run the project on your course hardware and regenerate this report before submission.")
     heading("Implementation and validation")
-    para("ID 6 gives seed 6017, match +2, mismatch -3 and gap -5. Smith–Waterman scores each "
+    para("ID 6 gives seed 6017, match +2, mismatch -3 and gap -5. SmithÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“Waterman scores each "
          "cell from the upper, left and upper-left neighbors. The zero option starts a new local "
          "alignment. All implementations sum cells modulo 2^32 and break ties by choosing the "
          "smallest one-based row-major position. Test ID 0 reproduces the published answers. "
@@ -121,15 +127,23 @@ def main():
                 if line.startswith("Model name:")), "see hardware.json")
     mem = next((line.strip() for line in hardware["system_memory"].splitlines()
                 if line.startswith("Mem:")), hardware["system_memory"])
-    para(f"CPU: {cpu}. CPU concurrency used: {hardware['requested_cores']}. Memory: {mem}. "
+    mpi_version = args.logs / "mpi-version.txt"
+    mpi_name = (mpi_version.read_text() if mpi_version.exists() else hardware["mpi"]).splitlines()[0]
+    cuda_name = next((line for line in hardware["cuda"].splitlines() if "release" in line), hardware["cuda"].splitlines()[0])
+    para(f"CPU: {cpu}. Physical cores used: {hardware['requested_cores']}. WSL2 guest RAM: {mem.split()[1]}. "
          f"GPU: {' / '.join(hardware['gpu'].splitlines())}.")
     para(f"C++: {hardware['compiler'].splitlines()[0]} [{hardware['cpu_flags']}]. "
-         f"MPI: {hardware['mpi'].splitlines()[0]}. CUDA: {hardware['cuda'].splitlines()[0]} "
+         f"MPI: {mpi_name}, unbound. CUDA: {cuda_name} "
          f"[{hardware['gpu_flags']}].")
     para(f"Main problem: {n} x {m}. Times are medians of five logged runs. Throughput is N*M/(time*10^9). "
          "Host memory is the maximum rank RSS over those runs. Device bytes in the logs account for "
          "explicit device allocations. Sequence generation and process startup are excluded from timing.")
 
+    if (args.logs / "check-model").exists():
+        para("Measurements ran on a personal laptop in Ubuntu under WSL2. Thread and rank counts "
+             "were capped at the physical core count. Placement was left to the scheduler. "
+             "The CUDA packages were downloading during the CPU sweep, so background load may "
+             "have increased timing variation. No second node was used.")
     story.append(PageBreak())
     heading("OpenMP results")
     omp_series = []
@@ -145,11 +159,18 @@ def main():
          f"{best_omp['version']} with {best_omp['threads']} threads and {baseline/best_omp['t']:.2f}x "
          "speedup. Small inputs can expose synchronization and thread startup costs even with tiling.")
 
+    diag = group("omp_scale","omp_diag","threads")[-1]
+    tiled = group("omp_scale","omp_tile","threads")[-1]
+    side = tiled["size"]
+    para(f"At {tiled['threads']} threads, tiling took {tiled['t']:.4f} s versus {diag['t']:.4f} s for diagonals. "
+         f"With T={side}, the barrier count falls from {n+m-1:,} to {ceil(n/side)+ceil(m/side)-1:,}. "
+         "Contiguous row updates reuse short private buffers. The first and last tile waves each have "
+         "only one job, leaving most threads idle. The fastest tile in the sweep is a point estimate.")
     if group("mpi_model"):
         story.append(PageBreak())
         heading("MPI communication and pipeline model")
         para("Each rank owns consecutive columns and advances through row blocks. Its left neighbor "
-             "sends the previous block boundary plus a top corner. The rank keeps its previous score row "
+             "sends its right edge for the current block plus a top corner. The rank keeps its previous score row "
              "across blocks. A checksum sum, global maximum and minimum eligible position give the "
              "same answer as sequential row-major traversal.")
         ping = defaultdict(list)
@@ -159,12 +180,13 @@ def main():
         sizes = sorted(ping)
         med = np.array([median(ping[x]) for x in sizes])
         x = np.array(sizes, dtype=float)
-        slope, intercept = np.polyfit(x, med, 1)
-        # Compare least squares on the interior and on the two nonnegative boundaries.
-        candidates = [(float(med.mean()), 0.0), (0.0, float(x @ med / (x @ x)))]
+        # Weight by inverse median time to minimize relative error over the full size range.
+        slope, intercept = np.polyfit(x, med, 1, w=1/med)
+        candidates = [(np.sum(1/med)/np.sum(1/med**2), 0.0),
+                      (0.0, np.sum(x/med)/np.sum((x/med)**2))]
         if slope >= 0 and intercept >= 0:
-            candidates.append((float(intercept), float(slope)))
-        alpha, beta = min(candidates, key=lambda pair: np.sum((med-pair[0]-pair[1]*x)**2))
+            candidates.append((intercept, slope))
+        alpha, beta = min(candidates, key=lambda pair: np.sum(((med-pair[0]-pair[1]*x)/med)**2))
         graph("mpi_pingpong", "One-way seconds", "Bytes", [
             ("Median", x, med), ("Fit", x, alpha+beta*x)], logx=True, logy=True)
         model = group("mpi_model")
@@ -173,7 +195,7 @@ def main():
         a, b = ceil(m/ranks)*tc, 0.0
         if ranks > 1:
             a, b = a+4*beta, alpha+4*beta
-        para(f"The one-way estimate is half the round-trip time. The nonnegative least-squares fit "
+        para(f"The one-way estimate is half the round-trip time. The single-node fit minimizes squared relative errors across message sizes to keep large transfers from dominating the latency estimate. It "
              f"gives alpha={alpha:.5g} s and beta={beta:.5g} s/byte. Sequential cell cost tc={tc:.5g} s.")
         para("For block height h, the slowest rank computes h*ceil(M/P) cells. A boundary message "
              "adds alpha + 4*beta*(h+1) seconds when P>1. Define a=ceil(M/P)*tc+4*beta and "
@@ -183,6 +205,11 @@ def main():
              "Setting its derivative to zero gives h*=sqrt(N*b/((P-1)*a)) for P>1 and b>0. "
              "Clamp to the valid range and check the integer model. For P=1, the ideal model "
              "has no communication tradeoff.")
+        para("Each process generates its own columns. MPI_Allreduce finds the highest score. "
+             "Each rank then offers its earliest matching index or the largest unsigned 64-bit "
+             "value if it has no candidate. MPI_MIN selects the earliest global position even "
+             "when the smallest rank encountered the same score on a later row. Summing the "
+             "local checksums and retaining the low 32 bits preserves the modular sum.")
         story.append(PageBreak())
         heading("MPI model validation and scaling")
         predicted = lambda h: (ceil(n/h)+ranks-1)*(a*h+b)
@@ -198,17 +225,41 @@ def main():
              "predicted. The model omits collective costs and assumes uniform stage time, linear "
              "message cost and a full last block. Cache, MPI protocol transitions and scheduling "
              "can move the measured minimum.")
+        check = next((p for p in model if p["size"] == optimum), None)
+        if check:
+            para(f"At the predicted optimum itself, the measured median was {check['t']:.4f} s "
+                 f"against {predicted(optimum):.4f} s predicted. The model charges only half a "
+                 "ping-pong round trip per stage. Blocking handoffs can also leave the receiver waiting.")
         strong, weak = group("mpi_strong", key="ranks"), group("mpi_weak", key="ranks")
         graph("mpi_scaling", "Ratio", "Ranks", [
-            ("Strong speedup", [p["ranks"] for p in strong], [strong[0]["t"]/p["t"] for p in strong]),
-            ("Strong efficiency", [p["ranks"] for p in strong], [strong[0]["t"]/p["t"]/p["ranks"] for p in strong]),
+            ("Strong speedup", [p["ranks"] for p in strong], [baseline/p["t"] for p in strong]),
+            ("Strong efficiency", [p["ranks"] for p in strong], [baseline/p["t"]/p["ranks"] for p in strong]),
+            ("Weak scaled speedup", [p["ranks"] for p in weak], [p["ranks"]*weak[0]["t"]/p["t"] for p in weak]),
             ("Weak efficiency", [p["ranks"] for p in weak], [weak[0]["t"]/p["t"] for p in weak])])
         para("Strong scaling holds both dimensions fixed. Weak scaling increases the width "
-             "proportionally to rank count. Strong speedup here uses one MPI rank as its reference. "
-             "Weak efficiency is the one-rank time divided by the time at P ranks.")
+             "proportionally to rank count. Strong speedup uses the sequential baseline. Divide by P for efficiency. "
+             "Weak efficiency is the one-rank time divided by the time at P ranks. Multiplying by P gives scaled speedup.")
 
+        story.append(PageBreak())
+        heading("Scaling on one node")
+        table([["Ranks","Strong s","Speedup","Efficiency","Weak width","Weak s","Efficiency"]] +
+              [[q["ranks"], f"{q['t']:.4f}", f"{baseline/q['t']:.2f}x",
+                f"{baseline/q['t']/q['ranks']:.1%}", w["m"], f"{w['t']:.4f}",
+                f"{weak[0]['t']/w['t']:.1%}"] for q,w in zip(strong,weak)])
+        para(f"The single MPI rank took {strong[0]['t']/baseline:.2f} times the sequential time. "
+             "The pipeline still copies boundary values and follows the block loop even without a neighbor. "
+             "The difference in per-cell time also helps explain why a model calibrated from "
+             "the two-row baseline can predict too short a run.")
+        para(f"With {weak[-1]['ranks']} ranks and a constant {weak[0]['m']} columns per rank, "
+             f"weak efficiency reached {weak[0]['t']/weak[-1]['t']:.1%}. Each extra rank adds a stage "
+             "before the final rank can begin. A late sender also stalls every downstream receiver. "
+             "The two-rank ping-pong experiment cannot capture all these waits.")
+        para("The small-message points matter for the pipeline. One large transfer can cost more "
+             "than thousands of short ones. In this dataset ordinary least squares across bytes "
+             "gave a negative intercept, so the relative-error fit was used for both constants. "
+             "The jump near 4096 bytes in the ping-pong plot shows a limitation of a single straight line.")
     story.append(PageBreak())
-    heading("CUDA and hybrid extension")
+    heading("CUDA wavefronts")
     para("Naive CUDA updates one anti-diagonal per launch with one thread per cell. For a "
          "100,000-square grid that is 199,999 wavefront launches. In tiled CUDA, each block "
          "fills its tile in shared memory; synchronization inside the block preserves cell "
@@ -230,6 +281,8 @@ def main():
     else:
         para("CUDA correctness, timing, plots and profiling are pending an NVIDIA run. "
              "The supplied scripts execute and collect evidence for these items.")
+    story.append(PageBreak())
+    heading("Profiling and hybrid extension")
     if args.profile_notes:
         para(args.profile_notes.read_text().strip())
     else:
@@ -241,8 +294,8 @@ def main():
         mixed = next(p for p in hybrid if p["version"] == "hybrid")
         para(f"D2 uses {mixed['ranks']} MPI rank with {mixed['threads']} OpenMP threads on this "
              f"node and is compared with {pure['ranks']} pure MPI ranks. The measured ratio "
-             f"(pure MPI time / hybrid time) is {pure['t']/mixed['t']:.2f}x. Each hybrid row "
-             "block invokes the tiled routine. Repeated team setup and barriers can offset "
+             f"(pure MPI time / hybrid time) is {pure['t']/mixed['t']:.2f}x. The single rank uses one full-height row "
+             "block with 64-wide tiles. This exposes the whole wavefront. Barriers can offset "
              "the communication avoided by using fewer ranks.")
 
     story.append(PageBreak())
@@ -260,8 +313,17 @@ def main():
         else:
             rows.append([version, "-", "-", "Pending", "-", "-", "-"])
     table(rows)
-    para("Each row uses the fastest measured configuration for that version on the main input. "
-         "The denominator for summary speedup is the two-row sequential implementation. "
+    if gpu:
+        sample = data[("baseline","seq",n,m,1,1,base["size"])][0]
+        para(f"The reference for {n:,} by {m:,} was score {sample['best']} at "
+             f"({sample['i']}, {sample['j']}), checksum {sample['checksum']}. The benchmark checks "
+             "all four fields on every trial, including a separate reference for each weak-scaling width.")
+        para("The host RSS includes process and runtime overhead. The diagonal buffers grow with M, "
+             "and the tiled versions keep bottom and right edges plus private working storage. "
+             "The GPU additionally holds a result per column or tile column. No version stores "
+             "the full alignment matrix during a benchmark.")
+    para("Each row selects the fastest median in its scaling or comparison series. "
+         "Summary speedup divides the two-row sequential time by each version time. GPU MiB covers explicit device buffers only. "
          "See runs.csv for per-trial values, commands.log for invocations and raw outputs, "
          "pingpong.csv for message measurements and hardware.json for the system details.")
     story.append(PageBreak())

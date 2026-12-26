@@ -24,3 +24,19 @@ test: cpu
 	python3 verify.py
 clean:
 	rm -rf $(B)
+
+# The laptop measurements used two separate datasets on the same machine.
+OUT ?= logs/repeat
+export MPIEXEC ?= mpirun --bind-to none
+LAPTOP = --n 20000 --m 20000 --cores 8
+.PHONY: measure-cpu measure-gpu
+measure-cpu: cpu
+	python3 verify.py --large
+	python3 benchmark.py --mode cpu $(LAPTOP) --out $(OUT)/cpu
+	ompi_info --version > $(OUT)/cpu/mpi-version.txt
+	cat /etc/os-release > $(OUT)/cpu/os.txt
+	python3 verify.py --large --scale-check
+	python3 benchmark.py --mode check-model $(LAPTOP) --out $(OUT)/cpu/check-model
+measure-gpu: cuda $(B)/seq
+	python3 verify.py --gpu-only --large --scale-check
+	python3 benchmark.py --mode gpu $(LAPTOP) --out $(OUT)/gpu

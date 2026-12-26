@@ -1,0 +1,35 @@
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 10
+best=32 i=3249 j=19698 checksum=364905274 time=0.267013647
+PEAK_RSS_KIB=21036
+PEAK_RSS_KIB=20836
+PEAK_RSS_KIB=21156
+PEAK_RSS_KIB=21056
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 10
+best=32 i=3249 j=19698 checksum=364905274 time=0.269031907
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=21248
+PEAK_RSS_KIB=21140
+PEAK_RSS_KIB=20720
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 10
+best=32 i=3249 j=19698 checksum=364905274 time=0.286520527
+PEAK_RSS_KIB=20964
+PEAK_RSS_KIB=20848
+PEAK_RSS_KIB=20592
+PEAK_RSS_KIB=20936
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 10
+best=32 i=3249 j=19698 checksum=364905274 time=0.257747074
+PEAK_RSS_KIB=21064
+PEAK_RSS_KIB=21312
+PEAK_RSS_KIB=21120
+PEAK_RSS_KIB=21000
+
+OMP_NUM_THREADS=1 mpirun --bind-to none -np 4 /usr/bin/python3 memory.py bin/mpi 20000 20000 6 10
+best=32 i=3249 j=19698 checksum=364905274 time=0.257736294
+PEAK_RSS_KIB=20988
+PEAK_RSS_KIB=20976
+PEAK_RSS_KIB=20864
+PEAK_RSS_KIB=21268
+
